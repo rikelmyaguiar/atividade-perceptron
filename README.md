@@ -25,3 +25,7 @@ Abra o terminal e execute
 
 ```bash
 pip install numpy
+````
+Excute o arquivo:
+```bash
+python main.py
